@@ -20,7 +20,7 @@ console.log(false)
 //"const" (the value will remaine the same)
 
 
-let middleSchool = 'king ms'
+//let middleSchool = 'king ms'
 
 console.log(schoolName)
 console.log(middleSchool)
@@ -53,7 +53,7 @@ alert("Thanks " + userName + "Enjoy ypur weekend!")
 // Exponents: a ** b -> a raised to the b power
 // Increment (++) & Decrement (--): Quick +1 or -1 operations 
 
-let lives = 3 
+//let lives = 3 
 lives = lives - 1 
 // console.log(lives) 
 
@@ -65,7 +65,7 @@ const userAge = 17
 const favoriteSubject = Math
 
 //method 1 concaenation
-const message = Hello my name is " + userName +  "
+//const message = Hello my name is " + userName +  "
 
 console.log(message)
 //method 2: template literals
@@ -74,8 +74,40 @@ console.log (messageTwo)
 
 // Multi-Lines String without \n
 const bio = ``
-=== USER PROFILE ===
-Name: ${userName}
-Age:${userAge} 
+//=== USER PROFILE ===
+//Name: ${userName}
+//Age:${userAge} 
 ``
 console.log(bio) 
+
+
+console.log(hello)
+function slope(x1,y1, x2, y2){
+    numerator = y2 - y1;
+    denominator = x2 - x1
+
+    if( denominator === 0){
+        console.log ('divide by zero')
+    }
+    slope = numerator / denomiator
+}
+slope(5,7,3,7) 
+// arrow function
+// const function_name = (params) => {
+//      body of function    
+//}
+
+const slope2 = (x1, y1, x2, y2)
+    numerator = y2 - y1;
+    denominator = x2 - x1
+     if( denominator === 0){
+        console.log ('divide by zero')
+    }
+//const function_name = (params) => code to be executed
+const tipCalculator = (billAmnt, tipPercent) 
+billAmnt * tipPercent/100
+const tip = (100,20)
+console.log(`the tip is ${tip}`) //string litertal 
+
+// arrow function 
+celsius (F-32)*5/9 
