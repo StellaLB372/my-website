@@ -95,3 +95,8 @@ main {
 .box_10{
     background-color: tan;
 }
+
+.Choose_Plan{
+    display: flex;
+    justify-content: center; 
+}
