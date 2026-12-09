@@ -22,8 +22,8 @@ console.log(false)
 
 //let middleSchool = 'king ms'
 
-console.log(schoolName)
-console.log(middleSchool)
+
+
 
 //schoolName = Deering High School
 //middleSchool = Lyman Moore MS
@@ -37,14 +37,14 @@ console.log(middleSchool)
 //alert('Welcome to my website')
 
 // input(message).     -> create a popup with message and entry widget
-const response1 = prompt("What is your name")
-const response2 = promet("What is your favorite food?")
+// const response1 = prompt("What is your name")
+// ÷onst response2 = promet("What is your favorite food?")
 
 
 
 
 
-alert("Thanks " + userName + "Enjoy ypur weekend!")
+// alert("Thanks " + userName + "Enjoy ypur weekend!")
 
 
 // Arithmetic Operater
@@ -54,7 +54,7 @@ alert("Thanks " + userName + "Enjoy ypur weekend!")
 // Increment (++) & Decrement (--): Quick +1 or -1 operations 
 
 //let lives = 3 
-lives = lives - 1 
+// lives = lives - 1 
 // console.log(lives) 
 
 // concatenation and template literals
@@ -67,7 +67,7 @@ const favoriteSubject = Math
 //method 1 concaenation
 //const message = Hello my name is " + userName +  "
 
-console.log(message)
+// console.log(message)
 //method 2: template literals
 const messageTwo = `Hello my name is $(userName) and I am $(userAge) years old`
 console.log (messageTwo)
@@ -77,11 +77,9 @@ const bio = ``
 //=== USER PROFILE ===
 //Name: ${userName}
 //Age:${userAge} 
-``
 console.log(bio) 
 
-
-console.log(hello)
+// console.log(hello)
 function slope(x1,y1, x2, y2){
     numerator = y2 - y1;
     denominator = x2 - x1
@@ -89,7 +87,7 @@ function slope(x1,y1, x2, y2){
     if( denominator === 0){
         console.log ('divide by zero')
     }
-    slope = numerator / denomiator
+    // slope = numerator / denomiator
 }
 slope(5,7,3,7) 
 // arrow function
@@ -97,17 +95,29 @@ slope(5,7,3,7)
 //      body of function    
 //}
 
-const slope2 = (x1, y1, x2, y2)
-    numerator = y2 - y1;
-    denominator = x2 - x1
+// const slope2 = (x1, y1, x2, y2)
+    // numerator = y2 - y1;
+    // denominator = x2 - x1
      if( denominator === 0){
         console.log ('divide by zero')
     }
 //const function_name = (params) => code to be executed
-const tipCalculator = (billAmnt, tipPercent) 
-billAmnt * tipPercent/100
+// const tipCalculator = (billAmnt, tipPercent) 
+// billAmnt * tipPercent/100
 const tip = (100,20)
-console.log(`the tip is ${tip}`) //string litertal 
+// console.log(`the tip is ${tip}`) //string litertal 
 
 // arrow function 
-celsius (F-32)*5/9 
+// celsius (F-32)*5/9 
+
+const myPlaylist = ["Song 1", "Song 2", "Song 3", "Song 4"]
+console.log(myPlaylist, myPlaylist.length)
+console.log(myPlaylist[0])
+console.log(myPlaylist[2])
+console.log(myPlaylist[myPlaylist.length-1])
+myPlaylist.push("Song 5")
+myPlaylist.unshift("Song 6")
+const lastsong = myPlaylist.pop()
+console.log(lastsong)
+myPlaylist.splice(1,2,"Replacement Song", "Replacment Song")
+console.log(myPlaylist)

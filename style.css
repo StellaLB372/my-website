@@ -99,4 +99,14 @@ main {
 .Choose_Plan{
     display: flex;
     justify-content: center; 
+    border: 2px solid black;
+}
+.Free{
+    border: 2px solid black;
+}
+.Standard{
+    border: 2px solid black;
+}
+.Enterprise{
+    border: 2px solid black;
 }
