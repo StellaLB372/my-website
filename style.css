@@ -98,7 +98,7 @@ main {
 
 .Choose_Plan{
     display: flex;
-    justify-content: center; 
+    justify-content: center;
     border: 2px solid black;
 }
 .Free{
@@ -109,4 +109,7 @@ main {
 }
 .Enterprise{
     border: 2px solid black;
+}
+.Message{
+    
 }
