@@ -110,6 +110,14 @@ main {
 .Enterprise{
     border: 2px solid black;
 }
-.Message{
-    
+
+img{
+    width: 65px;
+    border-radius: 50px;
+    height: 65px; 
+
+}
+.Messages{
+    display: flex;
+    flex-direction: column;
 }
