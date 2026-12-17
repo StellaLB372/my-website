@@ -1,14 +1,27 @@
+const testScores = [88, 94, 76, 100, 82, 91] 
+
+for (let i = 0; i < testScores.length; i++) {
+    console.log (testScores[i]) 
+}
+    let totalPoints = 0
+    for(let i = 0; i < testScores.length; i++){
+        totalPoints = totalPoints + testScores [i]
+    }
+    const averageScore = totalPoints / testScores.length
+    console.log (averageScore)
+//
+
 //String
-console.log("10")
-console.log("Portland High School")
+//console.log("10")
+//console.log("Portland High School")
 
 //Numbers
-console.log(10)
-console.log (10.54)
+//console.log(10)
+//console.log (10.54)
 
 //Booleans
-console.log(true)
-console.log(false)
+//console.log(true)
+//console.log(false)
 
 
 
@@ -60,36 +73,36 @@ console.log(false)
 // concatenation and template literals
 // concatenation: method for combining strings by adding them
 
-const userName = "Sam" 
-const userAge = 17
-const favoriteSubject = Math
+//const userName = "Sam" 
+//const userAge = 17
+//const favoriteSubject = Math
 
 //method 1 concaenation
 //const message = Hello my name is " + userName +  "
 
 // console.log(message)
 //method 2: template literals
-const messageTwo = `Hello my name is $(userName) and I am $(userAge) years old`
-console.log (messageTwo)
+//const messageTwo = `Hello my name is $(userName) and I am $(userAge) years old`
+//console.log (messageTwo)
 
 // Multi-Lines String without \n
-const bio = ``
+//const bio = ``
 //=== USER PROFILE ===
 //Name: ${userName}
 //Age:${userAge} 
-console.log(bio) 
+//console.log(bio) 
 
 // console.log(hello)
-function slope(x1,y1, x2, y2){
-    numerator = y2 - y1;
-    denominator = x2 - x1
+//function slope(x1,y1, x2, y2){
+    //numerator = y2 - y1;
+    //denominator = x2 - x1
 
-    if( denominator === 0){
-        console.log ('divide by zero')
-    }
+    //if( denominator === 0){
+        //console.log ('divide by zero')
+
     // slope = numerator / denomiator
-}
-slope(5,7,3,7) 
+
+//slope(5,7,3,7) 
 // arrow function
 // const function_name = (params) => {
 //      body of function    
@@ -98,26 +111,30 @@ slope(5,7,3,7)
 // const slope2 = (x1, y1, x2, y2)
     // numerator = y2 - y1;
     // denominator = x2 - x1
-     if( denominator === 0){
-        console.log ('divide by zero')
-    }
+    // if( denominator === 0){
+        //console.log ('divide by zero')
+    
 //const function_name = (params) => code to be executed
 // const tipCalculator = (billAmnt, tipPercent) 
 // billAmnt * tipPercent/100
-const tip = (100,20)
+//const tip = (100,20)
 // console.log(`the tip is ${tip}`) //string litertal 
 
 // arrow function 
 // celsius (F-32)*5/9 
 
-const myPlaylist = ["Song 1", "Song 2", "Song 3", "Song 4"]
-console.log(myPlaylist, myPlaylist.length)
-console.log(myPlaylist[0])
-console.log(myPlaylist[2])
-console.log(myPlaylist[myPlaylist.length-1])
-myPlaylist.push("Song 5")
-myPlaylist.unshift("Song 6")
-const lastsong = myPlaylist.pop()
-console.log(lastsong)
-myPlaylist.splice(1,2,"Replacement Song", "Replacment Song")
-console.log(myPlaylist)
+//const myPlaylist = ["Song 1", "Song 2", "Song 3", "Song 4"]
+//console.log(myPlaylist, myPlaylist.length)
+//console.log(myPlaylist[0])
+//console.log(myPlaylist[2])
+//console.log(myPlaylist[myPlaylist.length-1])
+//myPlaylist.push("Song 5")
+//myPlaylist.unshift("Song 6")
+//const lastsong = myPlaylist.pop()
+//console.log(lastsong)
+//myPlaylist.splice(1,2,"Replacement Song", "Replacment Song")
+//console.log(myPlaylist)
+
+//Standard for Loop
+//for(let i = 0; i < 10; i++) {
+//console.log(`Lap number ${i}`)
